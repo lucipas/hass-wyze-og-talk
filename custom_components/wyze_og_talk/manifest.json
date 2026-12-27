@@ -1,0 +1,1 @@
+{"codeowners":["@lucipas"],"config_flow":true,"documentation":"https://github.com/lucipas/hass-wyze-og-talk","domain":"wyze_og_talk","iot_class":"local_push","name":"Wyze OG Talk","requirements":[],"version":"0.1.0"}
